@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-governance-nist-uae-arabic"
+version = "0.1.0"
+description = "Synthetic Artificial Intelligence (AI) governance reference implementation: Model Cards, NIST AI Risk Management Framework (RMF), EU AI Act tiers, PIPEDA and UAE PDPL residency checks, and bilingual Arabic / English Personal Information (PII) redaction."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Jay Lois", email = "lois4801@gmail.com" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ai-governance = "ai_governance_nist_uae_arabic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
