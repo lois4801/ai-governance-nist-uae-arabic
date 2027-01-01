@@ -42,7 +42,7 @@ class DriftMetrics:
 
     @property
     def status(self) -> str:
-        """Plain-English drift band using common PSI thresholds."""
+        """clear-language drift band using common PSI thresholds."""
         if self.psi < 0.10:
             return "stable"
         if self.psi < 0.25:
